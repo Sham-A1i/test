@@ -19,17 +19,15 @@ else:
 while state is True:
     if o == "+":
         print(f"{x} + {y} = {x+y}")
-        state = False        
-    else:
-        if o == "-":
-            print(f"{x} - {y} = {x-y}")
-            state = False            
-        else:
-            if o == "*":
-                print(f"{x} * {y} = {x*y}")
-                state = False                
-            else:
-                if o == "/":
-                    print(f"{x} / {y} = {x/y}")
-                    state = False                    
+        state = False
+    elif o == "-":
+        print(f"{x} - {y} = {x-y}")
+        state = False
+    elif o == "*":
+        print(f"{x} * {y} = {x*y}")
+        state = False
+    elif o == "/":
+        print(f"{x} / {y} = {x/y}")
+        state = False
+
 quit() # End-of-file (EOF)
